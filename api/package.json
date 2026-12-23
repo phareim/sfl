@@ -10,7 +10,7 @@
     "db:init:local": "wrangler d1 execute sfl-db --local --file=src/db/schema.sql"
   },
   "dependencies": {
-    "hono": "^4.13.16",
+    "hono": "^4.13.26",
     "nanoid": "^6.0.2"
   },
   "devDependencies": {
